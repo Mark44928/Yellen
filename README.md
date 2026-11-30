@@ -1,5 +1,3 @@
-<h1 align="center"><img src="assets/logo.svg?v=2" width="840" alt="Yellen"></h1>
-
 ![MIT License](https://img.shields.io/badge/license-MIT-yellow.svg)
 ![Vim](https://img.shields.io/badge/vim-9%2B-yellow.svg)
 ![Neovim](https://img.shields.io/badge/neovim-0.9%2B-yellow.svg)
