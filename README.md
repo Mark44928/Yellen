@@ -39,8 +39,6 @@ Two variants: **Dark** (`yellen`) and **Light** (`yellen-light`).
 
 ## Screenshots
 
-![Yellen site (live)](docs/screenshot-web.png)
-
 ## Preview
 
 ![Yellen palette preview — Dark and Light variants](assets/palette-preview.svg)
