@@ -35,6 +35,12 @@ make list-artifacts     # print every generated path (for dotfile scripts)
 
 Two variants: **Dark** (`yellen`) and **Light** (`yellen-light`).
 
+<!-- screenshots -->
+
+## Screenshots
+
+![Yellen site (live)](docs/screenshot-web.png)
+
 ## Preview
 
 ![Yellen palette preview — Dark and Light variants](assets/palette-preview.svg)
